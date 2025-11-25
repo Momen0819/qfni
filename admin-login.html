@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - لوحة التحكم</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        * {
+            font-family: 'Cairo', sans-serif;
+        }
+        body {
+            direction: rtl;
+            text-align: right;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        .login-container {
+            max-width: 450px;
+            margin: 50px auto;
+        }
+        .card {
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        .language-selector {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Language Selector -->
+    <div class="language-selector">
+        <div class="dropdown">
+            <button class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                <i class="bi bi-globe"></i> العربية
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item active" href="#"><i class="bi bi-check"></i> العربية</a></li>
+                <li><a class="dropdown-item" href="#">English</a></li>
+                <li><a class="dropdown-item" href="#">中文</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="login-container">
+            <div class="card">
+                <div class="card-body p-5">
+                    <div class="text-center mb-4">
+                        <div class="bg-primary rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                            <i class="bi bi-shield-lock text-white" style="font-size: 2.5rem;"></i>
+                        </div>
+                        <h3 class="mt-3">لوحة التحكم</h3>
+                        <p class="text-muted">شركة القافلة الآمنة للشحن</p>
+                    </div>
+                    
+                    <form>
+                        <div class="mb-3">
+                            <label for="username" class="form-label">
+                                <i class="bi bi-person"></i> اسم المستخدم
+                            </label>
+                            <input type="text" class="form-control form-control-lg" id="username" placeholder="أدخل اسم المستخدم" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="password" class="form-label">
+                                <i class="bi bi-lock"></i> كلمة المرور
+                            </label>
+                            <input type="password" class="form-control form-control-lg" id="password" placeholder="********" required>
+                        </div>
+                        
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="remember">
+                            <label class="form-check-label" for="remember">
+                                تذكرني
+                            </label>
+                        </div>
+                        
+                        <div class="d-grid gap-2">
+                            <a href="admin-dashboard.html" class="btn btn-primary btn-lg">
+                                <i class="bi bi-box-arrow-in-left"></i> تسجيل الدخول
+                            </a>
+                        </div>
+                    </form>
+                    
+                    <hr class="my-4">
+                    
+                    <div class="text-center">
+                        <p class="mb-2">
+                            <a href="#" class="text-decoration-none">نسيت كلمة المرور؟</a>
+                        </p>
+                        <p class="mt-4">
+                            <a href="index.html" class="text-decoration-none">
+                                <i class="bi bi-arrow-right"></i> العودة للموقع الرئيسي
+                            </a>
+                        </p>
+                    </div>
+
+                    <!-- Alert for Demo -->
+                    <div class="alert alert-info mt-3 mb-0">
+                        <small><i class="bi bi-info-circle"></i> <strong>Mockup:</strong> أي بيانات تعمل</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

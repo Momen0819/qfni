@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسئلة الشائعة - شركة القافلة الآمنة</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        * {
+            font-family: 'Cairo', sans-serif;
+        }
+        body {
+            direction: rtl;
+            text-align: right;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        .page-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            margin-bottom: 50px;
+        }
+        .accordion-button {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: #667eea;
+            color: white;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-truck"></i> شركة القافلة الآمنة
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">عن الشركة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">الخدمات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="reviews.html">آراء العملاء</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="faq.html">الأسئلة الشائعة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">اتصل بنا</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <div class="dropdown me-2">
+                        <button class="btn btn-outline-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            <i class="bi bi-globe"></i> العربية
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="#"><i class="bi bi-check"></i> العربية</a></li>
+                            <li><a class="dropdown-item" href="#">English</a></li>
+                            <li><a class="dropdown-item" href="#">中文 (Chinese)</a></li>
+                        </ul>
+                    </div>
+                    <a href="login.html" class="btn btn-outline-light me-2">تسجيل الدخول</a>
+                    <a href="register.html" class="btn btn-primary">إنشاء حساب</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container text-center">
+            <h1 class="display-4">الأسئلة الشائعة</h1>
+            <p class="lead">إجابات سريعة على أكثر الأسئلة تكراراً</p>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <div class="container mb-5">
+        
+        <!-- Search Box -->
+        <div class="row mb-5">
+            <div class="col-md-8 mx-auto">
+                <div class="card shadow">
+                    <div class="card-body p-4">
+                        <h5 class="mb-3 text-center">
+                            <i class="bi bi-search"></i> ابحث عن إجابتك
+                        </h5>
+                        <input type="text" class="form-control form-control-lg" placeholder="اكتب سؤالك هنا...">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Categories -->
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <div class="btn-group" role="group">
+                    <button type="button" class="btn btn-primary">الكل</button>
+                    <button type="button" class="btn btn-outline-primary">الشحن</button>
+                    <button type="button" class="btn btn-outline-primary">الأسعار</button>
+                    <button type="button" class="btn btn-outline-primary">الدفع</button>
+                    <button type="button" class="btn btn-outline-primary">التتبع</button>
+                    <button type="button" class="btn btn-outline-primary">أخرى</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Accordion - General Questions -->
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <h3 class="mb-3">
+                    <i class="bi bi-question-circle text-primary"></i> أسئلة عامة
+                </h3>
+                <div class="accordion" id="generalAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#general1">
+                                كيف يمكنني إنشاء حساب في الموقع؟
+                            </button>
+                        </h2>
+                        <div id="general1" class="accordion-collapse collapse show" data-bs-parent="#generalAccordion">
+                            <div class="accordion-body">
+                                يمكنك إنشاء حساب جديد بسهولة من خلال الضغط على زر "إنشاء حساب" في الصفحة الرئيسية، ثم ملء البيانات المطلوبة (الاسم، البريد الإلكتروني، رقم الهاتف، كلمة المرور). بعد ذلك سيتم إرسال رسالة تأكيد إلى بريدك الإلكتروني لتفعيل الحساب.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#general2">
+                                ما هي المناطق التي تغطيها خدماتكم؟
+                            </button>
+                        </h2>
+                        <div id="general2" class="accordion-collapse collapse" data-bs-parent="#generalAccordion">
+                            <div class="accordion-body">
+                                نحن نغطي جميع المحافظات والمدن المصرية، بالإضافة إلى خدمات الشحن الدولي إلى معظم دول العالم عبر الشحن البحري والجوي. لدينا فروع في القاهرة والإسكندرية والجيزة وأسوان وغيرها.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#general3">
+                                كم من الوقت يستغرق معالجة طلبي؟
+                            </button>
+                        </h2>
+                        <div id="general3" class="accordion-collapse collapse" data-bs-parent="#generalAccordion">
+                            <div class="accordion-body">
+                                عادةً ما تتم مراجعة والموافقة على الطلبات خلال 24 ساعة من إرسالها. بعد الموافقة، سيتم التواصل معك لتحديد موعد الاستلام ومناقشة تفاصيل الشحن والسعر النهائي.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Accordion - Shipping Questions -->
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <h3 class="mb-3">
+                    <i class="bi bi-box-seam text-success"></i> أسئلة حول الشحن
+                </h3>
+                <div class="accordion" id="shippingAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#shipping1">
+                                ما هي أنواع الشحن المتاحة؟
+                            </button>
+                        </h2>
+                        <div id="shipping1" class="accordion-collapse collapse" data-bs-parent="#shippingAccordion">
+                            <div class="accordion-body">
+                                نوفر أربعة أنواع من الشحن: <br>
+                                1. <strong>الشحن البري:</strong> للشحنات المحلية داخل مصر<br>
+                                2. <strong>الشحن البحري:</strong> للشحنات الدولية والحاويات<br>
+                                3. <strong>الشحن الجوي:</strong> للشحنات السريعة والعاجلة<br>
+                                4. <strong>شحن الحاويات:</strong> للبضائع الكبيرة والشحنات التجارية
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#shipping2">
+                                كيف يتم حساب تكلفة الشحن؟
+                            </button>
+                        </h2>
+                        <div id="shipping2" class="accordion-collapse collapse" data-bs-parent="#shippingAccordion">
+                            <div class="accordion-body">
+                                يتم حساب تكلفة الشحن بناءً على عدة عوامل:<br>
+                                - نوع الشحن (بري، بحري، جوي)<br>
+                                - وزن البضاعة وحجمها<br>
+                                - المسافة بين نقطة الاستلام والتسليم<br>
+                                - سرعة التوصيل المطلوبة<br>
+                                - الخدمات الإضافية (تأمين، تخزين، تغليف)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#shipping3">
+                                ما هي مدة التوصيل المتوقعة؟
+                            </button>
+                        </h2>
+                        <div id="shipping3" class="accordion-collapse collapse" data-bs-parent="#shippingAccordion">
+                            <div class="accordion-body">
+                                مدة التوصيل تعتمد على نوع الشحن:<br>
+                                - <strong>الشحن السريع:</strong> 1-3 أيام<br>
+                                - <strong>الشحن العادي:</strong> 5-7 أيام<br>
+                                - <strong>الشحن الاقتصادي:</strong> 10-15 يوم<br>
+                                - <strong>الشحن البحري الدولي:</strong> 20-45 يوم حسب الوجهة
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#shipping4">
+                                هل يمكن شحن جميع أنواع البضائع؟
+                            </button>
+                        </h2>
+                        <div id="shipping4" class="accordion-collapse collapse" data-bs-parent="#shippingAccordion">
+                            <div class="accordion-body">
+                                نقبل معظم أنواع البضائع، لكن هناك بعض القيود على المواد الخطرة، القابلة للاشتعال، أو المحظورة قانونياً. يُرجى التواصل معنا لمعرفة إمكانية شحن بضاعة معينة قبل إرسال الطلب.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Accordion - Payment Questions -->
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <h3 class="mb-3">
+                    <i class="bi bi-credit-card text-info"></i> أسئلة حول الدفع
+                </h3>
+                <div class="accordion" id="paymentAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#payment1">
+                                ما هي طرق الدفع المتاحة؟
+                            </button>
+                        </h2>
+                        <div id="payment1" class="accordion-collapse collapse" data-bs-parent="#paymentAccordion">
+                            <div class="accordion-body">
+                                نوفر عدة طرق للدفع:<br>
+                                - نقدي عند الاستلام أو التسليم<br>
+                                - تحويل بنكي<br>
+                                - بطاقات الائتمان (Visa, MasterCard)<br>
+                                - المحافظ الإلكترونية<br>
+                                - خطاب اعتماد (للشحنات الدولية الكبيرة)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#payment2">
+                                هل يمكن الدفع بالتقسيط؟
+                            </button>
+                        </h2>
+                        <div id="payment2" class="accordion-collapse collapse" data-bs-parent="#paymentAccordion">
+                            <div class="accordion-body">
+                                نعم، نوفر خيار الدفع بالأقساط للعملاء الدائمين والشحنات الكبيرة بناءً على اتفاق مسبق. يُرجى التواصل مع قسم المبيعات لمزيد من التفاصيل حول شروط الأقساط.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#payment3">
+                                متى يجب دفع تكلفة الشحن؟
+                            </button>
+                        </h2>
+                        <div id="payment3" class="accordion-collapse collapse" data-bs-parent="#paymentAccordion">
+                            <div class="accordion-body">
+                                يمكنك الدفع في أي من المراحل التالية:<br>
+                                - دفع مقدم عند تأكيد الطلب (50%)<br>
+                                - دفع عند الاستلام من موقعك<br>
+                                - دفع عند التسليم في الوجهة<br>
+                                طريقة الدفع تحدد حسب نوع الخدمة واتفاقك مع فريق المبيعات.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Accordion - Tracking Questions -->
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <h3 class="mb-3">
+                    <i class="bi bi-geo-alt text-warning"></i> أسئلة حول التتبع
+                </h3>
+                <div class="accordion" id="trackingAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tracking1">
+                                كيف يمكنني تتبع شحنتي؟
+                            </button>
+                        </h2>
+                        <div id="tracking1" class="accordion-collapse collapse" data-bs-parent="#trackingAccordion">
+                            <div class="accordion-body">
+                                يمكنك تتبع شحنتك بعدة طرق:<br>
+                                1. من خلال صفحة "تتبع الطلبات" على موقعنا باستخدام رقم الشحنة<br>
+                                2. من خلال لوحة التحكم الخاصة بك بعد تسجيل الدخول<br>
+                                3. عبر الرسائل النصية التي تصلك تلقائياً عند كل تحديث<br>
+                                4. بالتواصل مع خدمة العملاء
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tracking2">
+                                ماذا تعني حالات الشحنة المختلفة؟
+                            </button>
+                        </h2>
+                        <div id="tracking2" class="accordion-collapse collapse" data-bs-parent="#trackingAccordion">
+                            <div class="accordion-body">
+                                <strong>قيد المراجعة:</strong> الطلب في انتظار الموافقة من الإدارة<br>
+                                <strong>مقبولة:</strong> تمت الموافقة على الطلب وسيتم الاستلام قريباً<br>
+                                <strong>قيد الشحن:</strong> تم استلام البضاعة وهي في المخزن<br>
+                                <strong>في الطريق:</strong> الشحنة في طريقها للتسليم<br>
+                                <strong>تم التسليم:</strong> تم تسليم الشحنة بنجاح
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tracking3">
+                                هل سأتلقى إشعارات حول حالة شحنتي؟
+                            </button>
+                        </h2>
+                        <div id="tracking3" class="accordion-collapse collapse" data-bs-parent="#trackingAccordion">
+                            <div class="accordion-body">
+                                نعم، سيتم إرسال إشعارات تلقائية عبر:<br>
+                                - الرسائل النصية (SMS) على رقم هاتفك<br>
+                                - البريد الإلكتروني<br>
+                                - الإشعارات داخل حسابك على الموقع<br>
+                                سيتم إشعارك عند كل تحديث مهم في حالة شحنتك.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Still Have Questions -->
+        <div class="row mt-5">
+            <div class="col-md-12">
+                <div class="card bg-primary text-white text-center">
+                    <div class="card-body p-5">
+                        <h3 class="mb-3">
+                            <i class="bi bi-question-circle"></i> لم تجد إجابة لسؤالك؟
+                        </h3>
+                        <p class="lead mb-4">فريق خدمة العملاء جاهز لمساعدتك</p>
+                        <a href="contact.html" class="btn btn-light btn-lg me-2">
+                            <i class="bi bi-telephone"></i> اتصل بنا
+                        </a>
+                        <a href="https://wa.me/201234567890" target="_blank" class="btn btn-success btn-lg">
+                            <i class="bi bi-whatsapp"></i> راسلنا على واتساب
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>شركة القافلة الآمنة</h5>
+                    <p>شريككم الموثوق في عالم الشحن والنقل</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-white text-decoration-none">عن الشركة</a></li>
+                        <li><a href="services.html" class="text-white text-decoration-none">الخدمات</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>تواصل معنا</h5>
+                    <p><i class="bi bi-telephone"></i> +20 123 456 7890</p>
+                    <p><i class="bi bi-envelope"></i> info@qfni.ly</p>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 شركة القافلة الآمنة. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
